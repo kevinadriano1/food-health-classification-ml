@@ -97,3 +97,13 @@ Select the Python 3 kernel and run all cells in order. The notebook reads the CS
 - [`data/`](data/) contains the CSV used by the notebook and the AFCD Release 3 nutrient profiles workbook for reference.
 - [`figures/`](figures/) contains the saved charts, including the [random forest ROC curves](figures/random_forest_roc_curves_on_test_set.png) and [feature importances](figures/random_forest_top15_feature_importances.png).
 - [`requirements.txt`](requirements.txt) lists the Python dependencies.
+
+## References
+
+- Awan, A. A. (2023, September 13). [The curse of dimensionality in machine learning: Challenges, impacts, and solutions](https://www.datacamp.com/blog/curse-of-dimensionality-machine-learning). DataCamp.
+- GeeksforGeeks. (2026, May 2). [Random forest algorithm in machine learning](https://www.geeksforgeeks.org/machine-learning/random-forest-algorithm-in-machine-learning/).
+- Healthdirect Australia. (2025, March). [Junk food and your health](https://www.healthdirect.gov.au/junk-food-and-your-health).
+- Lindholm et al. (2022). *Machine learning: A first course for engineers and scientists*. Cambridge University Press.
+- Murel, J., & Kavlakoglu, E. (n.d.). [What is regularization?](https://www.ibm.com/think/topics/regularization) IBM.
+- Smolic, H. (2024, January 9). [F1 score](https://graphite-note.com/understanding-the-importance-of-f1-score-in-machine-learning-3/). Graphite Note.
+- World Health Organization. (2026, January 26). [Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
